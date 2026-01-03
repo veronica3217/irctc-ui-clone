@@ -1,0 +1,263 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #e9eef5;
+}
+
+/* HEADER */
+.top-bar {
+  background: #ff7a18;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff, #ff7a18);
+}
+
+.lang-btn {
+  background: #fff;
+  color: #ff7a18;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* NAV */
+.nav-bar {
+  background: #1e558c;
+  display: flex;
+}
+
+.nav-bar a {
+  padding: 15px 25px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.nav-bar a.active {
+  background: #2b6fb3;
+  border-bottom: 3px solid orange;
+}
+
+/* MAIN */
+.container {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+}
+
+/* CARD */
+.card {
+  border-radius: 18px;
+  padding: 30px;
+}
+
+/* LEFT */
+.left {
+  flex: 1;
+  background: linear-gradient(135deg, #1e558c, #0f355e);
+  color: #fff;
+}
+
+.left h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.train span {
+  display: inline-block;
+  width: 40px;
+  height: 25px;
+  background: orange;
+  margin-right: 10px;
+  border-radius: 4px;
+}
+
+.track {
+  margin-top: 20px;
+  height: 4px;
+  background: repeating-linear-gradient(
+    to right,
+    #ccc,
+    #ccc 20px,
+    transparent 20px,
+    transparent 35px
+  );
+}
+
+/* RIGHT */
+.right {
+  width: 420px;
+  background: #fff;
+}
+
+.right h2 {
+  background: #1e558c;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px 10px 0 0;
+}
+
+.sub {
+  text-align: center;
+  margin: 15px 0;
+}
+
+form {
+  padding: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.password-box {
+  position: relative;
+}
+
+#toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.options a {
+  text-decoration: none;
+  color: #1e558c;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ff7a18;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+@media (max-width: 992px) {
+
+  .container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .right {
+    width: 100%;
+  }
+
+  .left h2 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 600px) {
+
+  /* Header */
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  /* Navigation */
+  .nav-bar {
+    flex-wrap: wrap;
+  }
+
+  .nav-bar a {
+    flex: 1 1 50%;
+    text-align: center;
+    padding: 12px;
+  }
+
+  /* Cards */
+  .left h2 {
+    font-size: 26px;
+  }
+
+  .left p {
+    font-size: 15px;
+  }
+
+  .train span {
+    width: 30px;
+    height: 20px;
+  }
+
+  /* Login card */
+  .right h2 {
+    font-size: 20px;
+  }
+
+  input {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+}
+@media (max-width: 600px) {
+  .logo-img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .logo h1 {
+    font-size: 18px;
+  }
+
+  .logo p {
+    font-size: 12px;
+  }
+}
